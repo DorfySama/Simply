@@ -98,7 +98,7 @@ Explore the world as a **rabbit warrior**, fight enemies, chain attacks into com
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/Download-Simply%20for%20Windows-4CAF50?style=for-the-badge)](https://github.com/Dorfy373/Simply/releases/latest)
+[![Download](https://img.shields.io/badge/Download-Simply%20for%20Windows-4CAF50?style=for-the-badge)](https://github.com/DorfySama/Simply/releases/latest)
 
 </div>
 
@@ -175,9 +175,9 @@ I made the core design and architecture decisions and used AI as a supporting to
 
 ## 👤 Author
 
-**Dorfy373**
+**DorfySama**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Dorfy373-181717?style=for-the-badge&logo=github)](https://github.com/Dorfy373)
+[![GitHub](https://img.shields.io/badge/GitHub-DorfySama-181717?style=for-the-badge&logo=github)](https://github.com/DorfySama)
 
 ⭐ Thanks for checking out my project! If you like it, leave a star! 🐰⚔️
 
